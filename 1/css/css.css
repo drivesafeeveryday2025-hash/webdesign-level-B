@@ -1,0 +1,227 @@
+@charset "utf-8";
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "微軟正黑體", Arial, sans-serif;
+    font-size: 14px;
+    background: #fff;
+}
+#cover {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    z-index: 100;
+    background: rgba(51, 51, 51, 0.45);
+    top: 0;
+    left: 0;
+    display: none;
+}
+#coverr {
+    width: 65%;
+    min-width: 340px;
+    max-width: 640px;
+    min-height: 260px;
+    max-height: 85vh;
+    overflow-y: auto;
+    position: fixed;
+    z-index: 101;
+    background: #ffffff;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 20px;
+    border: 3px solid #FF9933;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+}
+#main {
+    width: 1024px;
+    height: 768px;
+    margin: 10px auto;
+    border: 1px solid #EE7700;
+    position: relative;
+}
+.ti {
+    width: 100%;
+    height: 100px;
+    background-size: cover;
+    background-position: center;
+    border-bottom: 1px solid #EE7700;
+}
+#ms {
+    width: 100%;
+    height: 545px;
+    display: flex;
+}
+#lf {
+    width: 210px;
+    height: 545px;
+    border-right: 1px solid #EE7700;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#menuput {
+    width: 100%;
+    padding: 8px;
+}
+.t {
+    font-weight: bold;
+    font-size: 16px;
+    color: #000;
+    display: block;
+    text-align: center;
+    padding: 6px 0;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 8px;
+}
+.mainmu {
+    width: 190px;
+    min-height: 36px;
+    line-height: 36px;
+    text-align: center;
+    background: url(../icon/01C01.gif) no-repeat center/100% 100%;
+    margin: 6px auto;
+    position: relative;
+    cursor: pointer;
+    font-weight: bold;
+}
+.mainmu:hover {
+    background: url(../icon/01C02.gif) no-repeat center/100% 100%;
+}
+.mainmu a, .mainmu2 a {
+    text-decoration: none;
+    color: #000;
+    display: block;
+}
+.mw {
+    display: none;
+    position: absolute;
+    left: 140px;
+    top: 10px;
+    z-index: 50;
+}
+.mainmu:hover > .mw {
+    display: block;
+}
+.mainmu2 {
+    width: 170px;
+    height: 32px;
+    line-height: 32px;
+    text-align: center;
+    background: url(../icon/01C03.gif) no-repeat center/100% 100%;
+    margin: 2px 0;
+}
+.mainmu2:hover {
+    background: url(../icon/01C04.gif) no-repeat center/100% 100%;
+}
+.dbor {
+    border: 1px solid #EE7700;
+    margin: 4px;
+    padding: 6px;
+}
+.di {
+    flex: 1;
+    height: 545px;
+    padding: 6px 10px;
+    overflow-y: auto;
+    position: relative;
+}
+.cent {
+    text-align: center;
+}
+#mwww {
+    width: 100%;
+    height: 260px;
+    margin: 6px auto;
+    border: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #fafafa;
+}
+#mwww img {
+    max-width: 100%;
+    max-height: 256px;
+}
+.ssaa {
+    list-style: none;
+    padding: 0;
+    margin: 6px 0;
+}
+.ssaa li {
+    padding: 4px 6px;
+    border-bottom: 1px dashed #ddd;
+    cursor: pointer;
+}
+.ssaa li:hover {
+    background: #fff8e7;
+}
+.sswww {
+    cursor: pointer;
+    padding: 4px;
+}
+#altt {
+    position: absolute;
+    width: 350px;
+    min-height: 100px;
+    background: rgba(255, 255, 204, 0.96);
+    border: 3px solid #FF9933;
+    padding: 10px;
+    z-index: 60;
+    display: none;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+.ri {
+    width: 210px;
+    height: 545px;
+    border-left: 1px solid #EE7700;
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.im {
+    margin: 4px auto;
+    text-align: center;
+}
+.im img {
+    width: 150px;
+    height: 103px;
+    border: 3px solid #FF9900;
+    object-fit: cover;
+}
+#bo {
+    width: 100%;
+    height: 120px;
+    border-top: 1px solid #EE7700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FFDD99;
+}
+table.back-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+table.back-table th, table.back-table td {
+    border: 1px solid #ccc;
+    padding: 6px;
+    text-align: center;
+}
+table.back-table tr.yel {
+    background: #FFCC66;
+}
+.bl {
+    color: #0000FF;
+    text-decoration: none;
+    margin: 0 4px;
+}
+.btn {
+    padding: 4px 12px;
+    cursor: pointer;
+}
