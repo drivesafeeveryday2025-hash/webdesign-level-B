@@ -16,9 +16,9 @@ if (!isset($_SESSION['user']) || $_SESSION['user'] !== 'admin') {
 <div id="all">
     <div id="title">
         <span>
-            <?= date("m 月 d 號 l") ?> |
+            <?= date("m 月 d 日 l") ?> |
             今日瀏覽: <?= $Total->find(['date' => date("Y-m-d")])['total'] ?? 0 ?> |
-            累積瀏覽: <?= $Total->sum('total') ?>
+            累計瀏覽: <?= $Total->sum('total') ?>
         </span>
         <a href="index.php" style="text-decoration:none; color:#2b662b; font-weight:bold;">回首頁</a>
     </div>

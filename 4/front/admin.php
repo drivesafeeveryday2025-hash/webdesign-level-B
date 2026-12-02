@@ -11,6 +11,7 @@ $_SESSION['ans'] = $a + $b;
 </table>
 <div class="ct" style="margin-top:12px;">
     <button onclick="login('admin')">確認</button>
+    <button onclick="lo('index.php')">返回</button>
 </div>
 <script>
 function login(table) {

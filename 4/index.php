@@ -10,7 +10,7 @@
 <body>
 <div id="main">
     <div id="top">
-        <a href="index.php" style="text-decoration:none; font-size:26px; font-weight:bold; color:#5c3d2e;">精品電子商務網站</a>
+        <a href="index.php"><img src="./icon/0416.jpg" alt="精品電子商務網站" style="height:75px;"></a>
         <div class="nav-links">
             <a href="index.php">回首頁</a> |
             <a href="?do=news">最新消息</a> |

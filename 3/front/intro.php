@@ -9,7 +9,11 @@ if (!$movie) {
 <div class="rb" style="padding:16px; display:flex; gap:18px;">
     <div style="width:45%; text-align:center;">
         <img src="./img/<?= htmlspecialchars($movie['poster']) ?>" style="max-width:260px; max-height:360px; border:2px solid #ffd666;">
-        <div style="margin-top:8px; color:#ccc;">預告片檔名：<?= htmlspecialchars($movie['trailer']) ?></div>
+        <?php if (!empty($movie['trailer']) && file_exists("./img/" . $movie['trailer'])): ?>
+            <video src="./img/<?= htmlspecialchars($movie['trailer']) ?>" controls style="width:100%; max-width:260px; margin-top:10px; border:1px solid #ffd666;"></video>
+        <?php else: ?>
+            <div style="margin-top:8px; color:#ccc;">預告片檔名：<?= htmlspecialchars($movie['trailer']) ?></div>
+        <?php endif; ?>
     </div>
     <div style="flex:1;">
         <div style="display:flex; justify-content:space-between; align-items:center;">

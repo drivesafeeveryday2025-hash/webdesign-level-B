@@ -1,4 +1,5 @@
 <?php
 include_once "../base.php";
-echo $Mem->count(['acc' => $_POST['acc'] ?? '']);
+$acc = $_POST['acc'] ?? '';
+echo ($acc === 'admin') ? 1 : $Mem->count(['acc' => $acc]);
 ?>

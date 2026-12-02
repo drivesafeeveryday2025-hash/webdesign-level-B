@@ -19,8 +19,8 @@
 </div>
 <script>
 const newsItems = [
-    { title: '年終特賣會開跑了', body: '即日期至本月底全館商品皆有優惠折扣，滿2000免運費，歡迎選購！' },
-    { title: '情人節特惠活動', body: '情侶對錶與精選皮件享85折優惠，數量有限售完為止！' }
+    { title: '年終特賣會開跑了', body: '即日期至年底，凡會員購物滿仟送佰，買越多送越多~' },
+    { title: '情人節特惠活動', body: '為了慶祝七夕情人節，將舉辦情人兩人到現場有七七折之特惠活動~' }
 ];
 function showNews(i) {
     document.getElementById('nTitle').textContent = newsItems[i].title;

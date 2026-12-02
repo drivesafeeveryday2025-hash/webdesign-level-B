@@ -4,7 +4,7 @@
         <fieldset style="width:28%;">
             <legend>網誌分類</legend>
             <p><a href="javascript:void(0)" class="type-item" onclick="getList(1, '健康新知')">健康新知</a></p>
-            <p><a href="javascript:void(0)" class="type-item" onclick="getList(2, '菸害防制')">菸害防制</a></p>
+            <p><a href="javascript:void(0)" class="type-item" onclick="getList(2, '菸害防治')">菸害防治</a></p>
             <p><a href="javascript:void(0)" class="type-item" onclick="getList(3, '癌症防治')">癌症防治</a></p>
             <p><a href="javascript:void(0)" class="type-item" onclick="getList(4, '慢性病防治')">慢性病防治</a></p>
         </fieldset>

@@ -4,7 +4,7 @@ $b = rand(10, 99);
 $_SESSION['ans'] = $a + $b;
 ?>
 <h2>第一次購物</h2>
-<p><a href="?do=reg" style="font-size:16px; font-weight:bold;">尚未註冊？請按此註冊會員</a></p>
+<p><a href="?do=reg"><img src="./icon/0413.jpg" alt="按此註冊"></a></p>
 
 <h2>會員登入</h2>
 <table class="all" style="width:75%;">

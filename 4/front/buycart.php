@@ -36,12 +36,12 @@ if (!isset($_SESSION['mem'])) {
                 <td><?= (int)$g['stock'] ?></td>
                 <td><?= number_format($g['price']) ?></td>
                 <td><?= number_format($g['price'] * $qt) ?></td>
-                <td><a href="?do=buycart&del=<?= $id ?>">刪除</a></td>
+                <td><a href="?do=buycart&del=<?= $id ?>"><img src="./icon/0415.jpg" alt="刪除"></a></td>
             </tr>
         <?php endforeach; ?>
     </table>
     <div class="ct" style="margin-top:15px;">
-        <button onclick="lo('index.php')">繼續選購</button>
-        <button onclick="lo('?do=checkout')">進入結帳</button>
+        <a href="index.php"><img src="./icon/0411.jpg" alt="繼續選購商品"></a>
+        <a href="?do=checkout"><img src="./icon/0412.jpg" alt="進入結帳櫃檯"></a>
     </div>
 <?php endif; ?>

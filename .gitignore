@@ -1,0 +1,9 @@
+# Official exam archive & extracted raw materials (already deployed into 1-4)
+173002B11.7z
+173002B11/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

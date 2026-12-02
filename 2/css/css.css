@@ -64,7 +64,7 @@ body {
     display: block;
     padding: 10px 8px;
     margin-bottom: 6px;
-    background: #e3f2e3;
+    background: url(../icon/02B04.png) no-repeat center/100% 100%;
     border: 1px solid #b5d6b5;
     text-decoration: none;
     color: #1f4d1f;

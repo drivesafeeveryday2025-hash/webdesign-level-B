@@ -189,12 +189,12 @@ table.back-table th, table.back-table td {
     width: 540px;
     height: 370px;
     margin: 12px auto;
-    background: #222;
+    background: url(../icon/03D04.png) no-repeat center/100% 100%;
     border: 2px solid #ffd666;
-    padding: 25px 40px;
+    padding: 40px 100px 25px 100px;
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    gap: 12px;
+    gap: 8px;
 }
 .seat {
     background: #3a3a3a;

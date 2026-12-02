@@ -25,6 +25,7 @@ $mid = $Type->find($row['mid']);
     購買數量：
     <input type="number" id="qt" value="1" min="1" max="<?= max(1, (int)$row['stock']) ?>" style="width:60px;">
     <button onclick="buy(<?= $row['id'] ?>)">我要購買</button>
+    <button onclick="lo('index.php')">返回</button>
 </div>
 <script>
 function buy(id) {

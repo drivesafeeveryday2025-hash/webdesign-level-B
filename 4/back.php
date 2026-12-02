@@ -17,7 +17,7 @@ $pr = @unserialize($userRow['pr'] ?? '') ?: [];
 <body>
 <div id="main">
     <div id="top">
-        <a href="index.php" style="text-decoration:none; font-size:26px; font-weight:bold; color:#5c3d2e;">精品電子商務網站 - 後台管理</a>
+        <a href="index.php"><img src="./icon/0416.jpg" alt="精品電子商務網站" style="height:75px;"><img src="./icon/0417.jpg" alt="後台管理中心" style="height:55px; margin-left:8px;"></a>
         <div class="nav-links">
             <span>管理員：<?= htmlspecialchars($_SESSION['admin']) ?></span> |
             <a href="index.php">回前台</a>
